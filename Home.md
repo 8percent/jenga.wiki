@@ -1,4 +1,6 @@
-Welcome to the jenga wiki!
+# 안내 
+
+* [[스터디 스케쥴]]
 
 # 1부 소개
 
