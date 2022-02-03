@@ -60,4 +60,56 @@ class Farmer:
 		
 ```
 
+<summary>학진</summary>
+```
+CharacterFactory {
+	Character create(type) {
+		if type == "human" {
+			return Human()
+		} else if type == "dog" {
+			return Dog()
+		}
+	}
+}
+Character interface {
+	do()
+}
+
+main() {
+	Character ch = CharacterFactory.create(config.CharacterType)
+	ch.do()
+}
+==============================
+Factory interface {
+	Character create()
+}
+Character interface {
+	do()
+}
+HumanFactory {
+	Character create() {
+		return Human()		
+	}
+}
+DogFactory {
+	Character create() {
+		return Dog()		
+	}
+}
+
+Factory FactoryMaker(type) {	
+	if type == "human" {
+		return HumanFactory()
+	} else if type == "dog" {
+		return DogFactory()
+	}
+}
+
+main() {
+	Factory factory = FactoryMaker(config.FactoryType)
+	Character ch = factory.create()
+	ch.do()
+}
+```
+
 </details>
