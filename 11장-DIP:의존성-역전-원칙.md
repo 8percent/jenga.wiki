@@ -61,6 +61,7 @@ class Farmer:
 ```
 
 <summary>학진</summary>
+
 ```
 CharacterFactory {
 	Character create(type) {
@@ -110,6 +111,7 @@ main() {
 	Character ch = factory.create()
 	ch.do()
 }
+
 ```
 
 </details>
