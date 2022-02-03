@@ -59,6 +59,9 @@ class Farmer:
         self.tool.harvest()
 		
 ```
+</details>
+
+<details>
 
 <summary>학진</summary>
 
