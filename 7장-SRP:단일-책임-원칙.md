@@ -71,3 +71,10 @@ def action_b(model):
 
 
 </details>
+
+<details>
+  <summary>호성</summary>
+
+- 컴포넌트, 모듈, 라이브러리, 서비스는 어떤 차이가 있을까?
+
+</details>
