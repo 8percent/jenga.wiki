@@ -64,6 +64,8 @@ class Farmer:
 <details>
 
 <summary>학진</summary>
+급 디자인패턴에 의문이 생겨서 논의해보고 싶었습니다.
+왜 추상 팩토리 패턴이어야 하는가?
 
 ```
 CharacterFactory {
